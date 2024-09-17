@@ -11,7 +11,7 @@
 - Project Lead: Shashank Janagam Chandra
 
 
-- Database Designer: Jinal Shah
+- Database Engineer: Jinal Shah
 - DevOps / Automation: Raghavi Suresh
 - Test Engineer: Katreddy Siva Hemanth Reddy
 - UX Designer: Sai Chaitanya Musunuru
