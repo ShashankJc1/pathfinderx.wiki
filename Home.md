@@ -11,7 +11,7 @@
 - Project Lead: Shashank Janagam Chandra
 
 
-- Backend Developer: Jinal Shah
+- Database Designer: Jinal Shah
 - DevOps / Automation: Raghavi Suresh
 - Test Engineer: Katreddy Siva Hemanth Reddy
 - UX Designer: Sai Chaitanya Musunuru
