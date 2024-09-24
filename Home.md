@@ -29,6 +29,8 @@ The scope of the project defines the features, functionalities, and services tha
 - Requirements Engineer: Shashank Janagam Chandra
 
 ## Project Risks
+Below are potential risks associated with developing the travel recommendation and booking website                                                             
+
 
 ## Assumptions
 
