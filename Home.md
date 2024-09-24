@@ -7,7 +7,7 @@ The vision of this project is to create a comprehensive and personalized travel 
 ### Project Scope
 The scope of the project defines the features, functionalities, and services that will be delivered to achieve the project’s vision. 
 
-1. User Profiles and Personalization
+1. User Profiles and Personalization                                                                                                                    
 ----User Registration and Login: Enable users to create accounts, log in via email.
 ----Profile Customization: Allow users to input preferences (e.g., preferred destinations, budget range and interests).
 2.. Booking System Integration
