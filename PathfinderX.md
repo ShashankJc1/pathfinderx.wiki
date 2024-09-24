@@ -35,9 +35,9 @@ Below are potential risks associated with developing the travel recommendation a
 
 1. Technical Risks                                                                                                                                      
 The platform will rely heavily on third-party APIs (flight, hotel booking systems). Issues with API integration, such as downtime or poor response times, could affect the platform's functionality.                                                                                               
-2.Data Privacy and Security                                                                                                                                          
+2. Data Privacy and Security                                                                                                                                          
 The platform will handle sensitive user data (e.g., personal preferences, booking details, payment information), there is a risk of data breaches or non-compliance with privacy regulations.                                                                                                                   
-3.Incorrect or Incomplete API Integration                                                                                                                    Errors or inefficiencies in integrating third-party booking APIs (hotels, flights, activities) can result in incomplete or incorrect data, leading to booking errors and poor user experience.                                               
+3. Incorrect or Incomplete API Integration                                                                                                                    Errors or inefficiencies in integrating third-party booking APIs (hotels, flights, activities) can result in incomplete or incorrect data, leading to booking errors and poor user experience.                                               
 
 
 ## Assumptions
