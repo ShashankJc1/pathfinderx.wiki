@@ -1,4 +1,4 @@
-### Commune
+### PathfinderX
 * [Project Overview](../wiki)
 ### Requirements
 * [Major Features](../wiki/features)
