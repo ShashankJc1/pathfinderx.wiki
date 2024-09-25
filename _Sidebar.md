@@ -1,5 +1,5 @@
 ### PathfinderX
-* [Project Overview](https://github.com/ShashankJc1/PathfinderX/wiki)
+* [Project Overview](https://github.com/ShashankJc1/PathfinderX/wiki/PathfinderX)
 * [Project Board](https://github.com/users/ShashankJc1/projects/2)
 
 ### Requirements
