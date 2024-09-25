@@ -43,5 +43,10 @@ Poor optimized codes will make it challenging to scale the platform.
                                              
 
 
-## Assumptions
+## Assumptions                                                                                                                                                       
+These assumptions are based on user behavior, market trends, and technology availability.                                                                         
+Users Personalized Recommendations                                                                                                                            
+Users Itinerary Sharing  
+All-in-one booking solution                                                                                                                                      
+                                                                                                                           
 
