@@ -1,6 +1,6 @@
 ### PathfinderX
 * [Project Overview](../wiki)
-
+* [Project Board](https://github.com/users/ShashankJc1/projects/2)
 
 ### Requirements
 * [Major Features](../wiki/features)
