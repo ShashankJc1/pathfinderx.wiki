@@ -1,5 +1,7 @@
 ### PathfinderX
 * [Project Overview](../wiki)
+* [Project](../Projects/board project)
+
 ### Requirements
 * [Major Features](../wiki/features)
 * [Prototypes](../wiki/prototypes)
