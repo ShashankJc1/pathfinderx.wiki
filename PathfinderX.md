@@ -48,6 +48,7 @@ These assumptions are based on user behavior, market trends, and technology avai
 * Users Personalized Recommendations                                                                                                                            
 * Users Itinerary Sharing  
 * All-in-one booking solution
-* API Reliability                                                                                                                                      
+* API Reliability                                                                                                                                                
+* Scalability and Performance                                                                                                                                      
                                                                                                                            
 
