@@ -23,12 +23,11 @@ The scope of the project defines the features, functionalities, and services tha
 
 
 ## Roles
-- Project Lead: Shashank Janagam Chandra
+- Project Lead / Requirements Engineer : Shashank Janagam Chandra
 - Database Engineer: Jinal Shah
 - DevOps / Automation: Raghavi Suresh
 - Test Engineer: Katreddy Siva Hemanth Reddy
 - UX Designer: Sai Chaitanya Musunuru
-- Requirements Engineer: Shashank Janagam Chandra
 
 ## Project Risks
 Below are potential risks associated with developing the travel recommendation and booking website                                                              
