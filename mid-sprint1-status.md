@@ -2,4 +2,4 @@
 
 2. We successfully created basic design of website.
 
-3. Mono db has successfully linked. 
+3. Read Docs for Next, MongoDB and AI integration
