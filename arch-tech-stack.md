@@ -15,4 +15,4 @@
   * MongoDB (v6.0): To store user preferences, search histories, and other unstructured data.
 * AI:
 
-  * TensorFlow (v2.13): To power personalized trip recommendations.
+  * Google Gemini
