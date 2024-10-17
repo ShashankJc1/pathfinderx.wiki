@@ -6,11 +6,11 @@
 
 > * Setting up a login page entails creating an intuitive interface for users to securely enter their credentials, ensuring simple access while retaining privacy. Implementing password recovery and validation features is critical for improving user experience and security.
 
-3. Designing the dashbord.
+3. Designing the dashboard.
 
 > * The dashboard is designed to be visually appealing and well-organized, presenting vital information at a glance. It should prioritize user demands by including interactive components and data visualizations that allow for speedy decision-making and efficient navigation.
 
-4. Setting up data base storage for contact spam and signup page.
+4. Setting up data base storage for contact and signup page.
 
 > * Setting up database storage for the contact form and signup page entails creating organized tables to safely store user information and interactions. This ensures effective data management, allowing for spam screening and user authentication while being compliant with privacy requirements.
 
