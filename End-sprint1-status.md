@@ -50,7 +50,7 @@ In the next sprint, we aim to:
 
 * Finalized the decision to move forward with a minimalistic design for the dashboard to enhance user experience.
 
-* Increased scope to include usability testing of the front-end GUI.  We realized that this was crucial to make sure that ...
+* Increased scope to include usability testing of the front-end GUI.  We realized that this was crucial to make sure.
 
 ## Other Comments:
 No additional comments.
