@@ -10,14 +10,11 @@
 * Dashboard Design:
   * User dashboard created with basic layout, awaiting further feature integration.
 
-* Database Integration:
-  * MongoDB connected to store contact form data and user signup information.
+
 
 * Challenges:
   * API integration issues causing delays.
 
 * Next Steps:
-
-1. Complete profile customization.
-1. Add itinerary creation and travel calendar.
-1. Implement logout options.
+  * Database Integration: `MongoDB connected to store contact form data and user signup information.`
+  * Implement logout options.
