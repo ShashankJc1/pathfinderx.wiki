@@ -20,4 +20,4 @@
 
 1. Complete profile customization.
 1. Add itinerary creation and travel calendar.
-1. Implement logout and secure payment options.
+1. Implement logout options.
