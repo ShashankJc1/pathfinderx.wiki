@@ -2,7 +2,7 @@
 
 * Upload Photo Feature for User Profile
 
-  * Implement functionality to allow users to upload a profile picture for better personalization.
+   * Implement functionality to allow users to upload a profile picture for better personalization.
 
 * Create a File Upload Page
 
