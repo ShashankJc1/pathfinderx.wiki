@@ -16,7 +16,7 @@
 | firebase | :red_circle: | 0% |
 
 
-## Current Project Status: AMBER
+## Current Project Status
 ### Progress Summary:
 * Basic Website Structure:
    * Initial layout and UI/UX implemented.
