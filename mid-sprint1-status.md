@@ -42,10 +42,11 @@ We want to resolve the technical issue with the deployment tool.  Other than tha
 main goal is to finish the get the time feature.  
 
 ## Individual Team Member Status:
-_For each team member, describe what work was done in the past week, how it contributed to which feature, and what is that team member's planned activities for the upcoming week_
+
 
 * **Raghavi**: Worked on user story creation, contributing to the feature.  
 * **shashank**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
+
      
 
 
@@ -62,9 +63,6 @@ _Include any decisions that were made which change the project vision, scope, re
 
 * Increased scope to include usability testing of the front-end GUI.  We realized that this was crucial to make sure that ...
 
-## Other Comments:
-_this is anything else to be raised for attention_
-No other comments
 
 
 
@@ -72,17 +70,7 @@ No other comments
 
 
 
-## Mid-Sprint 1 Update
 
-### Progress Summary:
-* Basic Website Structure:
-   * Initial layout and UI/UX implemented.
-
-* Login/Signup Setup:
-  * User authentication integrated using JWT, with basic login and signup pages functional.
-
-* Dashboard Design:
-  * User dashboard created with basic layout, awaiting further feature integration.
 
 
 
