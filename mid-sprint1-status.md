@@ -17,11 +17,24 @@
 
 
 ## Current Project Status: AMBER
-_give a high level assessment of the status of the project.  Assess the project as either GREEN: all is going as planned, AMBER: there are some concerns with the progress, or technical challenges, or RED: we feel that the project is in trouble.   Describe why you assessed the project the way you did._
+### Progress Summary:
+* Basic Website Structure:
+   * Initial layout and UI/UX implemented.
 
-Having trouble getting the time module to work.  The API we were depending on is 
-not working as expected.   If we can solve that then weâ€™ll be back on track
+* Login/Signup Setup:
+  * User authentication integrated using JWT, with basic login and signup pages functional.
 
+* Dashboard Design:
+  * User dashboard created with basic layout, awaiting further feature integration.
+
+
+
+* Challenges:
+  * API integration issues causing delays.
+
+* Next Steps:
+  * Database Integration: `MongoDB connected to store contact form data and user signup information.`
+  * Implement logout options.
 ## Team Goals for the upcoming week: 
 _describe the major goals that the team will focus on for the next week_
 
