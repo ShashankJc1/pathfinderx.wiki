@@ -1,19 +1,3 @@
-# Project Status Update
-
-
-
-### Mid of Sprint 1
-### Date:  10/17/2024
-## Major Project Feature Summary:
-
-**Major Project Feature % completed to date**
-
-| Feature | Status | Completion Percentage |
-| -- | -- | -- |
-| getting the data | :green_circle: | 100% |
-| creation of login page | :yellow_circle: | 40% |
-|  mongodb setup | :yellow_circle: | 100% |
-| firebase | :red_circle: | 0% |
 
 
 ## Current Project Status
@@ -40,27 +24,11 @@
 We want to resolve the technical issue with the deployment tool.  Other than that our 
 main goal is to finish the get the time feature.  
 
-## Individual Team Member Status:
-
-
-* **Raghavi**: Worked on user story creation, contributing to the feature.  
-* **shashank**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
 
      
 
 
-## Team activities:
 
-_Description of activities in past week and who was involved.  List meetings and their purpose and who attended_
-
-* Had a follow up call with the team members about the progress
-
-
-## Team Project Decisions:
-
-_Include any decisions that were made which change the project vision, scope, requirements or architecture.  Also include rationale for decision_
-
-* Increased scope to include usability testing of the front-end GUI.  We realized that this was crucial to make sure that ...
 
 
 
