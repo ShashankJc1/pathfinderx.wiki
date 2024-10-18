@@ -54,8 +54,8 @@ main goal is to finish the get the time feature.
 
 _Description of activities in past week and who was involved.  List meetings and their purpose and who attended_
 
-* Working group meeting 2/14/2022 All, except Chai
-* Pair programming on the reporting dashboard API 2/12, 2/13 Frank & Chai
+* Had a follow up call with the team members about the progress
+
 
 ## Team Project Decisions:
 
