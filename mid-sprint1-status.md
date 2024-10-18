@@ -32,11 +32,10 @@
 * Challenges:
   * API integration issues causing delays.
 
-* Next Steps:
+.
+## Team Goals for the upcoming week: 
   * Database Integration: `MongoDB connected to store contact form data and user signup information.`
   * Implement logout options.
-## Team Goals for the upcoming week: 
-_describe the major goals that the team will focus on for the next week_
 
 We want to resolve the technical issue with the deployment tool.  Other than that our 
 main goal is to finish the get the time feature.  
