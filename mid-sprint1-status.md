@@ -76,6 +76,4 @@ _Include any decisions that were made which change the project vision, scope, re
 * Challenges:
   * API integration issues causing delays.
 
-* Next Steps:
-  * Database Integration: `MongoDB connected to store contact form data and user signup information.`
-  * Implement logout options.
+
