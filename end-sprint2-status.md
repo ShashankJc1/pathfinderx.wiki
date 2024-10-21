@@ -14,7 +14,6 @@
 | Implementing AI trip creation functionality | :green_circle: | 100% |
 | Creating API for flight Booking | :green_circle: | 100% |
 | Implementing Google geolocation api | :green_circle: | 100% |
-| Automate tests for API endpoints | :green_circle: | 100% |
 
 
 ## Current Project Status: Green
