@@ -1,8 +1,5 @@
 # Project Status Update
 
-_remove any comments in this markdown file that are italicized._
-
-_below specify which sprint, and whether it is the End of the sprint, or Mid of the sprint, and provide date._
 ### Mid of Sprint 2
 ### Date:  10/22/2024
 ## Major Project Feature Summary:
@@ -11,8 +8,8 @@ _below specify which sprint, and whether it is the End of the sprint, or Mid of 
 
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
-| Getting the time module | :green_circle: | 100% |
-| Time reporting dashboard | :yellow_circle: | 40% |
+| Adding a feature to logout | :green_circle: | 100% |
+| Adding a UI to edit profile | 🟢 circle: | 40% |
 | Prediction Module | :yellow_circle: | 15% |
 | Performance testing | :red_circle: | 0% |
 | Integration of authentication with platform | :yellow_circle: | 10% |
