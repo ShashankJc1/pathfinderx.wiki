@@ -10,9 +10,9 @@
 | -- | -- | -- |
 | Adding a feature to logout | 🟢 | 100% |
 | Adding a UI to edit profile | 🟢 | 100% |
-| Implement AI Trip creation functionality | 🟡 | 50% |
 | Integrating profile page for signup details | 🟢 | 100% |
-| Integration of authentication with platform | 🟡 | 10% |
+| Implement AI Trip creation functionality | 🟡 | 50% |
+| Integration of authentication with platform | 🟡 | 30% |
 | Add Location Functionality | 🟡 | 30% |
 | Create API for flight booking | 🔴 | 0% |
 
