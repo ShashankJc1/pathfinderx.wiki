@@ -31,6 +31,7 @@ main goal is to implement API for flight booking
      **This coming week:** 
 
 * **Jinal**: Worked on implementing AI trip creation functionality
+
      **This coming week:** complete this implementation using Google's Vertex AI API and Cloud Storage API 
 
 
