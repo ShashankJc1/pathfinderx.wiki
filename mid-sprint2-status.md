@@ -30,9 +30,9 @@ main goal is to implement API for flight booking
 * **Shashank**: 
      **This coming week:** 
 
-* **Jinal**: Worked on implementing AI trip creation functionality
+* **Jinal**: Worked on adding 'logout' feature and started working on adding UI to update profile
 
-     **This coming week:** complete this implementation using Google's Vertex AI API and Cloud Storage API 
+     **This coming week:** Complete the 'update' profile section and test it
 
 
 * **Chaitanya**: 
