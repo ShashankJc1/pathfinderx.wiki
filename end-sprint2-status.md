@@ -1,7 +1,7 @@
 # Project Status Update
 
 ### End of Sprint
-### Date:  10/20/2024
+### Date:  10/29/2024
 
 ## Major Project Feature Summary:
 
@@ -23,18 +23,15 @@
 
 ## Team Goals for the upcoming week: 
 
-`Main priority is resolving the technical issue with the deployment tool to ensure smooth deployment and hosting. We are looking to implement API for hotel booking as well as creating an api payment for it. Lastly one small feature to share/export itinerary.`
-
-
+Main priority is resolving the technical issue with the deployment tool to ensure smooth deployment and hosting. We are looking to implement API for hotel booking as well as creating an api payment for it. Lastly one small feature to share/export itinerary.
 
 
 
 ## Team activities:
 
-_Description of activities in past week and who was involved.  List meetings and their purpose and who attended_
-
-* Working group meeting 10/18/2024 All,
-* Pair programming to properly implement google API 20/19/2024 Shashank & Hemanth
+* Working group meeting 10/25/2024 All,
+* Pair programming to properly implement google API 10/26/2024 Shashank & Hemanth
+* Project Demo preparation 10/28/2024 Jinal & Raghavi
 
 ## Team Project Decisions:
 
@@ -46,7 +43,6 @@ _Description of activities in past week and who was involved.  List meetings and
 
 * Incorporating Interactive Map for Travel Pages
 
-* Increased scope to include usability testing of the front-end GUI.  We realized that this was crucial to make sure that ...
 
 ## Other Comments:
 
