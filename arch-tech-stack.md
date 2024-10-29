@@ -6,7 +6,7 @@
 
 * Back-end:
   * Python (v3.11): Programming language for back-end logic.
-   * Flask (v2.3): Web framework for handling API requests and authentication.
+   * Node.js with Next.js API Routes: Handles server-side logic and API endpoints within the Next.js framework.
    * GraphQL (v16): For flexible and efficient data querying.
   * JWT (JSON Web Tokens): For user authentication and secure sessions.
 
