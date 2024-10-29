@@ -18,12 +18,14 @@
 
 ## Current Project Status: Green
 
-`The project is assessed as GREEN, as all core objectives for Sprint 2 have been completed successfully. `
+The project is assessed as GREEN, as all core objectives for Sprint 2 have been completed successfully.
 
 
 ## Team Goals for the upcoming week: 
 
-Main priority is resolving the technical issue with the deployment tool to ensure smooth deployment and hosting. We are looking to implement API for hotel booking as well as creating an api payment for it. Lastly one small feature to share/export itinerary.
+* Main priority is resolving the technical issue with the deployment tool to ensure smooth deployment and hosting. 
+* We are looking to implement API for hotel booking as well as creating an api payment for it. 
+* Lastly one small feature to share/export itinerary.
 
 
 
