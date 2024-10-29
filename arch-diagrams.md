@@ -14,7 +14,9 @@ Next.js for the user interface
 * TensorFlow AI for trip recommendations
 * The app interacts with external services like Skyscanner API (flight data) and Vercel (hosting platform).
 
-![Screenshot 2024-10-01 at 8 37 00 PM](https://github.com/user-attachments/assets/67546417-98a2-47fe-b6e7-0c76a37f2af1)
+![Screenshot 2024-10-29 at 5 20 50 PM](https://github.com/user-attachments/assets/840a8c26-15c7-4d68-9dc6-74239125d285)
+
+
 
 
 # Component Diagram:
@@ -24,9 +26,9 @@ Next.js for the user interface
 * Next.js (Frontend)
 * Flask (Backend/API management)
 * MongoDB (Database)
-* TensorFlow AI (Recommendation system for personalized trips)
+* Vertex AI (Recommendation system for personalized trips)
 * JWT Auth Service (Authentication)
 * GraphQL API (Data processing and service for the frontend)
 * Flight Service (Interacts with Skyscanner for flight data)
 
-![Screenshot 2024-10-01 at 8 37 31 PM](https://github.com/user-attachments/assets/fa8b5af6-815e-4ccd-aaa4-6565e964ea0e)
+![Screenshot 2024-10-29 at 5 20 29 PM](https://github.com/user-attachments/assets/cab1adb3-c94d-4670-a1aa-a7854c25f37e)
