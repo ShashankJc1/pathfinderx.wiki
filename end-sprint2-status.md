@@ -27,7 +27,18 @@ The project is assessed as GREEN, as all core objectives for Sprint 2 have been 
 * We are looking to implement API for hotel booking as well as creating an api payment for it. 
 * Lastly one small feature to share/export itinerary.
 
+## Individual Team Member Status:
+_For each team member, describe what work was done in the past week, how it contributed to which feature, and what is that team member's planned activities for the upcoming week_
 
+* **Shashank**: Worked on implementing AI trip creation functionality
+
+* **Jinal**: Worked on adding 'logout' feature and adding a UI to update profile.
+
+* **Chaitanya**: 
+
+* **Hemanth**:
+
+* **Raghavi**: 
 
 ## Team activities:
 
