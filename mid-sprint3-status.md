@@ -15,7 +15,7 @@
 
 
 ## Current Project Status: Yellow 
-`The project is assessed as Yellow, as all core objectives for Sprint 2 have been completed successfully. The essential website structure is complete and performing well, with the login page, dashboard layout, and database integration for both contact and signup pages all functioning as intended
+`The project is assessed as Yellow, as all core objectives for Sprint 2 have been completed successfully. The essential website structure is complete and performing well, with the login page, dashboard layout, and database integration signup pages all functioning as intended.
 
 
 ## Team Goals for the upcoming week: 
