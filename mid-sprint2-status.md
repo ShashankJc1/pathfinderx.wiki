@@ -28,7 +28,7 @@ main goal is to implement API for flight booking
 ## Individual Team Member Status:
 
 * **Shashank**: 
-     **This coming week:** 
+    
 
 * **Jinal**: Worked on adding 'logout' feature and started working on adding UI to update profile
 
@@ -36,10 +36,10 @@ main goal is to implement API for flight booking
 
 
 * **Chaitanya**: 
-     **This coming week:** 
+    
 
 * **Hemanth**: 
-     **This coming week:** 
+  
 
 * **Raghavi**: worked on modifications and sprint planning
   
