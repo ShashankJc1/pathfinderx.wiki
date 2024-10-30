@@ -29,13 +29,12 @@ The project is assessed as GREEN, as all core objectives for Sprint 2 have been 
 
 ## Individual Team Member Status:
 
-* **Shashank**: Worked on implementing AI trip creation functionality
+* **Shashank**: Integrated the Gemini Vertex AI API into PathfinderX to power AI-driven trip recommendations.
 
 * **Jinal**: Worked on adding 'logout' feature and adding a UI to update profile.
 
-* **Chaitanya**: 
-
-* **Hemanth**:
+* **Chaitanya**: Worked on improving overall ui/ux design such as Intuitive Navigation, Clear Visual Hierarchy, Smooth Transitions Between Pages.
+* **Hemanth**: successfully implementing the Google Geolocation API to enhance user experience by offering location-based travel
 
 * **Raghavi**: Adding UI enhancements, worked on presentation & sprint planning.
 
