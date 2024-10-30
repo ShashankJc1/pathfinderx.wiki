@@ -18,7 +18,7 @@
   - Ensure the exported file is accessible offline and maintains a clear layout.
   - Provide download confirmation upon successful export and error handling for failed attempts.
 
-#### Objective 3: Conduct Unit Testing for API Endpoints
+#### Objective 3: Conduct Testing for API Endpoints
 - **Goal**: Verify API endpoint functionality and stability to ensure backend reliability and consistent performance.
 - **Tasks**:
   - Achieve 80% code coverage, including all logical branches and edge cases.
