@@ -28,17 +28,16 @@ In the next sprint, we aim to:
 
 ## Individual Team Member Status:
 * Shashank Janagam Chandra
-> *  Developed backend API routes for user authentication, including login, signup, and contact form data handling. Integrated MongoDB with the backend for user data storage and ensured secure handling of user information with JWT tokens for authentication.
-
+> *  
 
 * Katreddy Siva Hemanth Reddy
-> * Designed and implemented the frontend dashboard, creating a responsive layout with Tailwind CSS. Worked on integrating data from the backend to display user-specific information after successful login.
+> * 
 * Sai Chaitanya Musunuru
-> * Focused on UI/UX design, ensuring the application has a consistent and user-friendly interface. Designed wireframes for the login, signup, and dashboard pages and worked on improving the aesthetic appeal with modern design principles.
+> * 
 * Raghvi Suresh
-> * Managed project timelines, ensuring all team members were aligned with sprint goals. Monitored the development process closely, resolving blockers, and facilitating communication between team members for smooth progress.
+> * 
 * Jinal Shah
-> * Designed the MongoDB schema for user data, including fields for login credentials, profile information, and contact queries. Implemented data validation rules and connected the database to backend routes for smooth data flow.
+> * 
 
 ## Team activities:
 
