@@ -8,9 +8,9 @@
 
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
-| Payment Gateway | :green_circle: | 0% |
-| Setting up the login page|  :green_circle: | 100% |
-| Designing the dashboard | :green_circle: | 100% |
+| Payment Gateway | 🟡 : | 30% |
+| Hotel Booking API|  🔴 : | 0% |
+|  | :green_circle: | 100% |
 | Database setup for contact and signup pages | :green_circle: | 100% |
 
 
