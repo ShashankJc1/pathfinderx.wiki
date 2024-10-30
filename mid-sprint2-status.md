@@ -10,7 +10,7 @@
 | -- | -- | -- |
 |  logout Feature | 🟢 | 100% |
 | Integrating profile page for signup  | 🟢 | 100% |
-| Adding a UI to edit profile | 🟡 | 60% |
+| edit profile UI | 🟡 | 60% |
 | Implement AI Trip creation functionality | 🟡 | 50% |
 | Integration of authentication with platform | 🟡 | 30% |
 | Location Functionality | 🟡 | 30% |
