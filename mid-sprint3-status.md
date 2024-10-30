@@ -21,10 +21,10 @@
 ## Team Goals for the upcoming week: 
 In the next sprint, we aim to:
 
-* Implement additional dashboard features and refine UI/UX.
-* Add user-specific data handling to the dashboard.
-* Set up logout functionality and user profile management.
-* Begin testing and integration for data persistence across pages. 
+*  Build a Secure Payment System
+* Allow users to conveniently download travel itineraries for offline access in a well-organized PDF.
+* Perform Unit Testing on API Endpoints
+* Integrate Real-Time Hotel Data API for Recommendations
 
 ## Individual Team Member Status:
 * Shashank Janagam Chandra
