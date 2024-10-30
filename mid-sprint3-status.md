@@ -34,14 +34,14 @@ In the next sprint, we aim to:
 > * 
 * Sai Chaitanya Musunuru
 > * 
-* Raghvi Suresh
+* Raghavi Suresh
 > * 
 * Jinal Shah
 > * 
 
 ## Team activities:
 
-* Working group meeting 10/25/2024 All - The team met to review the project, discuss any current obstacles, demo overview and insights.
+*  10/25/2024 - The team meeting to review the project, discuss any current obstacles, demo overview and insights.
 
 
 ## Team Project Decisions:
