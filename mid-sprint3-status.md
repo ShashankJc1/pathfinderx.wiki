@@ -8,14 +8,14 @@
 
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
-| Payment Gateway | 🟡 : | 30% |
-| Hotel Booking API|  🔴 : | 0% |
-|  | :green_circle: | 100% |
-| Database setup for contact and signup pages | :green_circle: | 100% |
+| Payment Gateway | 🟡  | 30% |
+| Hotel Booking API|  🔴  | 0% |
+| Itinerary Export | 🟡  | 30% |
+| Unit Testing | 🔴  | 0% |
 
 
-## Current Project Status: GREEN
-`The project is assessed as GREEN, as all core objectives for Sprint 1 have been completed successfully. The foundational website structure, including the login page, dashboard design, and database integration for contact and signup pages, is in place and functioning as expected.`
+## Current Project Status: Yellow 
+`The project is assessed as Yellow, as all core objectives for Sprint 2 have been completed successfully. The foundational website structure, including the login page, dashboard design, and database integration for contact and signup pages, is in place and functioning as expected.`
 
 
 ## Team Goals for the upcoming week: 
