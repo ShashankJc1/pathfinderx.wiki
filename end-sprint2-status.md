@@ -37,7 +37,7 @@ The project is assessed as GREEN, as all core objectives for Sprint 2 have been 
 
 * **Hemanth**:
 
-* **Raghavi**: Adding UI enhancements, worked on presentation 
+* **Raghavi**: Adding UI enhancements, worked on presentation & sprint planning.
 
 ## Team activities:
 
