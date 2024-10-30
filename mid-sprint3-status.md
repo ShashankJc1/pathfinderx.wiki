@@ -15,7 +15,7 @@
 
 
 ## Current Project Status: Yellow 
-`The project is assessed as Yellow, as all core objectives for Sprint 2 have been completed successfully. The foundational website structure, including the login page, dashboard design, and database integration for contact and signup pages, is in place and functioning as expected.`
+`The project is assessed as Yellow, as all core objectives for Sprint 2 have been completed successfully. The foundational website structure, including the login page, dashboard design, and database integration for contact and signup pages, is in place and functioning as expected.
 
 
 ## Team Goals for the upcoming week: 
@@ -41,15 +41,12 @@ In the next sprint, we aim to:
 
 ## Team activities:
 
-* Standups meets (10/10/2024 and 10/14/2024): Full team participation.
-* Sprint Planning (10/15/2024): Defined objectives and features for Sprint 2.
-* UI/UX brainstorming sessions (10/13/2024): Collaborated on dashboard design improvements.
+* Working group meeting 10/25/2024 All - The team met to review the project, discuss any current obstacles, demo overview and insights.
+
 
 ## Team Project Decisions:
 
-* Finalized the decision to move forward with a minimalistic design for the dashboard to enhance user experience.
 
-* Increased scope to include usability testing of the front-end GUI.  We realized that this was crucial to make sure.
 
 ## Other Comments:
 No additional comments.
