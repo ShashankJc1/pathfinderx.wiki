@@ -42,7 +42,7 @@ main goal is to implement API for flight booking
      **This coming week:** 
 
 * **Raghavi**: worked on modifications and sprint planning
-     **This coming week:** 
+  
 
 
 
