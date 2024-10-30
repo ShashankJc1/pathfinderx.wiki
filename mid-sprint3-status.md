@@ -8,7 +8,7 @@
 
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
-| Basic website structure with UI/UX| :green_circle: | 100% |
+| Payment Gateway | :green_circle: | 0% |
 | Setting up the login page|  :green_circle: | 100% |
 | Designing the dashboard | :green_circle: | 100% |
 | Database setup for contact and signup pages | :green_circle: | 100% |
