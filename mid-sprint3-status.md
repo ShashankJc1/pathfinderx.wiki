@@ -8,10 +8,10 @@
 
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
-| Payment Gateway | 🟡  | 30% |
-| Hotel Booking API|  🔴  | 0% |
-| Itinerary Export | 🟡  | 30% |
-| Unit Testing | 🔴  | 0% |
+| Payment  | 🟡  | 50% |
+| Hotel Booking |  🔴  | 0% |
+| Itinerary Export | 🟡  | 50% |
+| Automate Testing | 🔴  | 0% |
 
 
 ## Current Project Status: Yellow 
