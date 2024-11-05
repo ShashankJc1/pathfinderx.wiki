@@ -27,17 +27,15 @@ In the next sprint, we aim to:
 * Integrate Real-Time Hotel Data API for Recommendations
 
 ## Individual Team Member Status:
-* Shashank Janagam Chandra
-*  
+* Shashank Janagam Chandra - 
 
-* Katreddy Siva Hemanth Reddy
-* 
-* Sai Chaitanya Musunuru
-* 
-* Raghavi Suresh
-* worked on the modification of Itinerary feature 
-* Jinal Shah
-* Working on exporting the travel itinerary in a portable format
+* Katreddy Siva Hemanth Reddy - 
+
+* Sai Chaitanya Musunuru - 
+
+* Raghavi Suresh - worked on the modification of Itinerary feature 
+
+* Jinal Shah - Working on exporting the travel itinerary in a portable format
 
 ## Team activities:
 
