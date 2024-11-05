@@ -1,7 +1,7 @@
 # Project Status Update
 
 ###  Mid of Sprint 3
-### Date:  10/31/2024
+### Date:  11/05/2024
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
@@ -28,16 +28,16 @@ In the next sprint, we aim to:
 
 ## Individual Team Member Status:
 * Shashank Janagam Chandra
-> *  
+*  
 
 * Katreddy Siva Hemanth Reddy
-> * 
+* 
 * Sai Chaitanya Musunuru
-> * 
+* 
 * Raghavi Suresh
-> * worked on the modification of Itinerary feature 
+* worked on the modification of Itinerary feature 
 * Jinal Shah
-> * 
+* Working on exporting the travel itinerary in a portable format
 
 ## Team activities:
 
