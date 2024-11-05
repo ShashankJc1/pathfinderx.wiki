@@ -19,7 +19,7 @@
 
 
 ## Team Goals for the upcoming week: 
-In the next sprint, we aim to:
+In the next week, we aim to:
 
 * Build a Secure Payment System
 * Allow users to conveniently download travel itineraries for offline access in a well-organized PDF.
