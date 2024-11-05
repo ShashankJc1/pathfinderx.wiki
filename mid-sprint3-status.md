@@ -21,9 +21,9 @@
 ## Team Goals for the upcoming week: 
 In the next sprint, we aim to:
 
-*  Build a Secure Payment System
+* Build a Secure Payment System
 * Allow users to conveniently download travel itineraries for offline access in a well-organized PDF.
-* Perform Unit Testing on API Endpoints
+* Perform Testing on API Endpoints
 * Integrate Real-Time Hotel Data API for Recommendations
 
 ## Individual Team Member Status:
@@ -35,13 +35,14 @@ In the next sprint, we aim to:
 * Sai Chaitanya Musunuru
 > * 
 * Raghavi Suresh
-> * 
+> * worked on the modification of Itinerary feature 
 * Jinal Shah
 > * 
 
 ## Team activities:
 
-*  10/25/2024 - The team meeting to review the project, discuss any current obstacles, demo overview and insights.
+*  11/01/2024 - The team meeting to review the project, discuss any current obstacles, demo overview and insights.
+*  10/28/2024 - Discussions on tasks for the current sprints and suggestions.
 
 
 ## Team Project Decisions:
