@@ -29,9 +29,9 @@ In the next week, we aim to:
 ## Individual Team Member Status:
 * Shashank Janagam Chandra - integrating backend payment gatway
 
-* Katreddy Siva Hemanth Reddy - 
+* Katreddy Siva Hemanth Reddy - working on the testing plan 
 
-* Sai Chaitanya Musunuru - 
+* Sai Chaitanya Musunuru - working on the hotel booking api 
 
 * Raghavi Suresh - worked on the modification of Itinerary feature 
 
