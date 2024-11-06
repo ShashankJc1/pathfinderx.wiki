@@ -9,9 +9,9 @@
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
 | Payment  | 🟡  | 50% |
-| Hotel Booking |  🔴  | 0% |
+| Hotel Booking |  🔴  | 25% |
 | Itinerary Export | 🟡  | 50% |
-| Automate Testing | 🔴  | 0% |
+| Automate Testing | 🔴  | 25% |
 
 
 ## Current Project Status: Yellow 
@@ -39,8 +39,7 @@ In the next week, we aim to:
 
 ## Team activities:
 
-*  11/01/2024 - The team meeting to review the project, discuss any current obstacles, demo overview and insights.
-*  10/28/2024 - Discussions on tasks for the current sprints and suggestions.
+*  10/30/2024 - Regular discussion on tasks for the current sprints and suggestions.
 
 
 ## Team Project Decisions:
