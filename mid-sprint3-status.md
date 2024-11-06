@@ -27,7 +27,7 @@ In the next week, we aim to:
 * Integrate Real-Time Hotel Data API for Recommendations
 
 ## Individual Team Member Status:
-* Shashank Janagam Chandra - 
+* Shashank Janagam Chandra - integrating backend payment gatway
 
 * Katreddy Siva Hemanth Reddy - 
 
