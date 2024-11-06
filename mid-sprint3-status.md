@@ -44,6 +44,7 @@ In the next week, we aim to:
 
 ## Team Project Decisions:
 
+testing - currently we decided on unit testing for basic functionalities and postman for our api testing.
 
 
 ## Other Comments:
