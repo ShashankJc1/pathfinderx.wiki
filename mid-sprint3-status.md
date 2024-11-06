@@ -38,7 +38,7 @@ In the next week, we aim to:
 
 ## Team activities:
 
-*  10/30/2024 - Regular discussion on tasks for the current sprints and suggestions.
+*  10/30/2024 - weekly discussion on tasks for the current sprint and suggestions.
 
 
 ## Team Project Decisions:
