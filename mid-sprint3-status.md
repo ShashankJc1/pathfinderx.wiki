@@ -15,8 +15,7 @@
 
 
 ## Current Project Status: Yellow 
-`The project is assessed as Yellow, as all core objectives for Sprint 2 have been completed successfully. The essential website structure is complete and performing well, with the login page, dashboard layout, and database integration signup pages all functioning as intended.
-
+`The project is assessed as Yellow, as all the team members have taken up their individual tasks and started working on it. Some key features, like Payment Gateway Integration and Itinerary Export, are halfway through completion. However, certain critical aspects, such as Hotel Booking Integration and Functional Testing, are still in the early stages and require accelerated progress to ensure timely delivery.`
 
 ## Team Goals for the upcoming week: 
 In the next week, we aim to:
