@@ -39,9 +39,8 @@ The project is assessed as, as all core objectives for Sprint 3 have been comple
 
 ## Team activities:
 
-* Working group meeting 10/31/2024,
-* 
-* worked on 
+*  10/31/2024 Team meeting to discuss the current features issues and task completion.
+ 
 
 ## Team Project Decisions:
 
