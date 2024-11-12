@@ -9,23 +9,24 @@
 
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
-| Upgraded website structure with UI/UX| :green_circle: | 100% |
-| Setting up the logout page|  :green_circle: | 100% |
-| Implementing AI trip creation functionality | :green_circle: | 100% |
-| Creating API for flight Booking | :green_circle: | 100% |
-| Implementing Google geolocation api | :green_circle: | 100% |
+| Payment Gateway Integration | :green_circle: | 100% |
+| Hotel Booking Integration|  :green_circle: | 100% |
+| Itinerary Export | :green_circle: | 100% |
+| Functional Testing | 🟡 | 35% |
 
 
-## Current Project Status: Green
 
-The project is assessed as GREEN, as all core objectives for Sprint 2 have been completed successfully.
+## Current Project Status: 
+
+The project is assessed as , as all core objectives for Sprint 3 have been completed successfully. Some key features, like Payment Gateway Integration and Itinerary Export, are halfway through completion. However, certain critical aspects, such as Hotel Booking Integration and Functional Testing, are still in the early stages and require accelerated progress to ensure timely delivery. `
 
 
 ## Team Goals for the upcoming week: 
 
-* Main priority is resolving the technical issue with the deployment tool to ensure smooth deployment and hosting. 
-* We are looking to implement API for hotel booking as well as creating an api payment for it. 
-* Lastly one small feature to share/export itinerary.
+* Build a Secure Payment System
+* Allow users to conveniently download travel itineraries for offline access in a well-organized PDF.
+* Perform Testing on API Endpoints
+* Integrate Real-Time Hotel Data API for Recommendations
 
 ## Individual Team Member Status:
 
