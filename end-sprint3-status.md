@@ -1,7 +1,7 @@
 # Project Status Update
 
 ### End of Sprint
-### Date:  11/11/2024
+### Date:  11/12/2024
 
 ## Major Project Feature Summary:
 
@@ -18,7 +18,7 @@
 
 ## Current Project Status: 
 
-The project is assessed as, as all core objectives for Sprint 3 have been completed successfully. Enhancing collaboration between the teams working on Payment Gateway and Itinerary Export could also support knowledge sharing that might streamline Hotel Booking Integration. However, certain critical aspects, such as Hotel Booking Integration and Functional Testing, are still in the early stages and require accelerated progress to ensure timely delivery.
+The project is assessed as Green, as all core objectives for Sprint 3 have been completed successfully. 
 
 
 ## Team Goals for the upcoming week: 
@@ -32,25 +32,21 @@ The project is assessed as, as all core objectives for Sprint 3 have been comple
 
 * **Shashank**: 
 
-* **Jinal**:
+* **Jinal**: Completed the feature of exporting the travel itinerary in a PDF format
 * **Chaitanya**: 
 * **Hemanth**: 
 * **Raghavi**: 
 
 ## Team activities:
 
-*  10/31/2024 Team meeting to discuss the current features issues and task completion.
+*  11/7/2024 Team meeting to discuss the current features issues and task completion.
+* 11/11/2024 Raghavi and Jinal meetup for project sprint status and sprint 4 planning
  
 
 ## Team Project Decisions:
 
-* Increased Scope to Include Usability Testing of the Front-End GUI
-
-* Addition of a Sophisticated AI Trip Recommendation Feature
-
-* Use of Google OAuth 2.0 for Authentication
-
-* Incorporating Interactive Map for Travel Pages
+* Conduct system testing to verify the core functionalities of the platform and catch issues.
+* Use Postman for testing API endpoints, ensuring they function correctly and handle errors properly.
 
 
 ## Other Comments:
