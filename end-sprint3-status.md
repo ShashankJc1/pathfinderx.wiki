@@ -23,10 +23,9 @@ The project is assessed as Green, as all core objectives for Sprint 3 have been 
 
 ## Team Goals for the upcoming week: 
 
-* Build a Secure Payment System
-* Allow users to conveniently download travel itineraries for offline access in a well-organized PDF.
-* Perform Testing on API Endpoints
-* Integrate Real-Time Hotel Data API for Recommendations
+* Perform System Testing
+* System Deployment
+* Preparing for the final presentation
 
 ## Individual Team Member Status:
 
