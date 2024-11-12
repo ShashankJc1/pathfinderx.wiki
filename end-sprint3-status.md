@@ -18,7 +18,7 @@
 
 ## Current Project Status: 
 
-The project is assessed as , as all core objectives for Sprint 3 have been completed successfully. Enhancing collaboration between the teams working on Payment Gateway and Itinerary Export could also support knowledge sharing that might streamline Hotel Booking Integration. However, certain critical aspects, such as Hotel Booking Integration and Functional Testing, are still in the early stages and require accelerated progress to ensure timely delivery. `
+The project is assessed as, as all core objectives for Sprint 3 have been completed successfully. Enhancing collaboration between the teams working on Payment Gateway and Itinerary Export could also support knowledge sharing that might streamline Hotel Booking Integration. However, certain critical aspects, such as Hotel Booking Integration and Functional Testing, are still in the early stages and require accelerated progress to ensure timely delivery.
 
 
 ## Team Goals for the upcoming week: 
