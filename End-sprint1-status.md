@@ -21,6 +21,13 @@
 | Hotel Booking Integration|  :green_circle: | 100% |
 | Itinerary Export | :green_circle: | 100% |
 | Functional Testing | 🟡 | 35% |
+|  logout Feature | 🟢 | 100% |
+| Integrating profile page for signup  | 🟢 | 100% |
+| edit profile UI | 🟡 | 60% |
+| Implement AI Trip creation functionality | 🟡 | 50% |
+| Integration of authentication with platform | 🟡 | 30% |
+| Location Functionality | 🟡 | 30% |
+| flight booking API | 🔴 | 0% |
 
 ## Current Project Status: GREEN
 `The project is assessed as GREEN, as all core objectives for Sprint 1 have been completed successfully. The foundational website structure, including the login page, dashboard design, and database integration for contact and signup pages, is in place and functioning as expected.`
