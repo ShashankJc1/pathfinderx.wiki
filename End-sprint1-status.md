@@ -12,22 +12,22 @@
 | Setting up the login page|  :green_circle: | 100% |
 | Designing the dashboard | :green_circle: | 100% |
 | Database setup for contact and signup pages | :green_circle: | 100% |
-| Upgraded website structure with UI/UX| :green_circle: | 100% |
-| Setting up the logout page|  :green_circle: | 100% |
-| Implementing AI trip creation functionality | :green_circle: | 100% |
-| Creating API for flight Booking | :green_circle: | 100% |
-| Implementing Google geolocation api | :green_circle: | 100% |
-| Payment Gateway Integration | :green_circle: | 100% |
-| Hotel Booking Integration|  :green_circle: | 100% |
-| Itinerary Export | :green_circle: | 100% |
-| Functional Testing | 🟡 | 35% |
-|  logout Feature | 🟢 | 100% |
-| Integrating profile page for signup  | 🟢 | 100% |
-| edit profile UI | 🟡 | 60% |
-| Implement AI Trip creation functionality | 🟡 | 50% |
-| Integration of authentication with platform | 🟡 | 30% |
-| Location Functionality | 🟡 | 30% |
-| flight booking API | 🔴 | 0% |
+| Upgraded website structure with UI/UX| :red_circle: | 0% |
+| Setting up the logout page|  :red_circle: | 0% |
+| Implementing AI trip creation functionality | :red_circle: | 0% |
+| Creating API for flight Booking | :red_circle: | 0% |
+| Implementing Google geolocation api | :red_circle: | 0% |
+| Payment Gateway Integration | :red_circle: | 0% |
+| Hotel Booking Integration|  :red_circle: | 0% |
+| Itinerary Export | :red_circle: | 0% |
+| Functional Testing | :red_circle: | 0% |
+|  logout Feature | :red_circle: | 0% |
+| Integrating profile page for signup  |:red_circle: | 0% |
+| edit profile UI | :red_circle: | 0% |
+| Implement AI Trip creation functionality |:red_circle: | 0% |
+| Integration of authentication with platform |:red_circle: | 0% |
+| Location Functionality | :red_circle:| 0% |
+| flight booking API | :red_circle: | 0% |
 
 ## Current Project Status: GREEN
 `The project is assessed as GREEN, as all core objectives for Sprint 1 have been completed successfully. The foundational website structure, including the login page, dashboard design, and database integration for contact and signup pages, is in place and functioning as expected.`
