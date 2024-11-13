@@ -13,7 +13,9 @@
 | Designing the dashboard | :green_circle: | 100% |
 | Database setup for contact and signup pages | :green_circle: | 100% |
 | Upgraded website structure with UI/UX| :red_circle: | 0% |
-| Setting up the logout page|  :red_circle: | 0% |
+|  logout Feature | :red_circle: | 0% |
+| edit profile UI | :red_circle: | 0% |
+| Location Functionality | :red_circle:| 0% |
 | Implementing AI trip creation functionality | :red_circle: | 0% |
 | Creating API for flight Booking | :red_circle: | 0% |
 | Implementing Google geolocation api | :red_circle: | 0% |
@@ -21,13 +23,7 @@
 | Hotel Booking Integration|  :red_circle: | 0% |
 | Itinerary Export | :red_circle: | 0% |
 | Functional Testing | :red_circle: | 0% |
-|  logout Feature | :red_circle: | 0% |
-| Integrating profile page for signup  |:red_circle: | 0% |
-| edit profile UI | :red_circle: | 0% |
-| Implement AI Trip creation functionality |:red_circle: | 0% |
-| Integration of authentication with platform |:red_circle: | 0% |
-| Location Functionality | :red_circle:| 0% |
-| flight booking API | :red_circle: | 0% |
+
 
 ## Current Project Status: GREEN
 `The project is assessed as GREEN, as all core objectives for Sprint 1 have been completed successfully. The foundational website structure, including the login page, dashboard design, and database integration for contact and signup pages, is in place and functioning as expected.`
