@@ -15,3 +15,8 @@ Objective 3 : Enhance UI/ UX
 
 Goal:
 The goal of enhancing UI/UX is to create an intuitive, visually appealing interface that makes navigation simple and engaging for users. By aligning design with user needs and reducing friction, enhanced UI/UX fosters satisfaction, encourages return visits, and builds brand loyalty.
+
+Objective 4: Unit Testing
+
+Goal:
+The goal of unit testing is to ensure that individual components of code function correctly in isolation, helping to catch errors early in development. By validating each unit, developers can build a more reliable and maintainable application, reducing the risk of errors in later stages.
