@@ -11,7 +11,7 @@
 Next.js for the user interface
 * Next.js routes for backend API requests
 * MongoDB for data storage
-* TensorFlow AI for trip recommendations
+* Vertex AI for trip recommendations
 * The app interacts with external services like Skyscanner API (flight data) and Vercel (hosting platform).
 
 ![Screenshot 2024-11-13 at 4 51 57 PM](https://github.com/user-attachments/assets/67e4ddfb-ab05-459e-8102-459b211ab8ef)
