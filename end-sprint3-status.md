@@ -22,9 +22,9 @@
 | Payment Gateway Integration | :yellow_circle: | 80% |
 | Hotel Booking Integration|  :green_circle: | 100% |
 | Itinerary Export | :yellow_circle: | 50% |
-| Performance Testing | :red_circle: | 0% |
-| Unittesting Testing | :red_circle: | 0% |
 | API endpoint Testing | :red_circle: | 0% |
+| Unittesting Testing | :red_circle: | 0% |
+| Performance Testing | :red_circle: | 0% |
 | Implementing CI/CD using Github actions | :red_circle: | 0% |
 | Deployment and hosting | :red_circle: | 0% |
 
