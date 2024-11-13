@@ -1,4 +1,4 @@
-## Sprint 4 Plan - Objectives
+## Sprint 4 Plan 
 
 ## Objective 1: CI/CD Implementation
 
