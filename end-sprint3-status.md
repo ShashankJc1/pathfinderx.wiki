@@ -38,7 +38,7 @@ The project is assessed as AMBER,
 
 ## Team Goals for the upcoming week: 
 
-* Perform System Testing
+* Perform Testing
 * System Deployment
 * Preparing for the final presentation
 * Completing the backlog task 
