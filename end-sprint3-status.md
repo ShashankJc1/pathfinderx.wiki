@@ -9,10 +9,26 @@
 
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
-| Payment Gateway Integration | :green_circle: | 100% |
-| Hotel Booking Integration|  :green_circle: | 100% |
-| Itinerary Export | :green_circle: | 100% |
-| Functional Testing | 🟡 | 35% |
+| website structure with UI/UX| :green_circle: | 100% |
+| Setting up the login page|  :green_circle: | 100% |
+| Designing the dashboard | :green_circle: | 100% |
+| Database setup for contact and signup pages | :green_circle: | 100% |
+| Upgraded website structure with UI/UX| :red_circle: | 0% |
+|  logout Feature | :red_circle: | 0% |
+| edit profile UI | :red_circle: | 0% |
+| Location Functionality | :red_circle:| 0% |
+| Implementing AI trip creation functionality | :red_circle: | 0% |
+| Creating API for flight Booking | :red_circle: | 0% |
+| Implementing Google geolocation api | :red_circle: | 0% |
+| Payment Gateway Integration | :red_circle: | 0% |
+| Hotel Booking Integration|  :red_circle: | 0% |
+| Itinerary Export | :red_circle: | 0% |
+| Performance Testing | :red_circle: | 0% |
+| Unittesting Testing | :red_circle: | 0% |
+| API endpoint Testing | :red_circle: | 0% |
+| Implementing CI/CD using Github actions | :red_circle: | 0% |
+| Deployment and hosting | :red_circle: | 0% |
+
 
 
 
