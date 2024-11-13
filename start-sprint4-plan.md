@@ -8,7 +8,7 @@ The goal of CI/CD implementation is to automate and streamline the software deve
 
 Goal: 
 The goal of deployment and hosting is to deliver a secure, scalable, and reliable application experience to users. 
-Ensuring fast, error-free, and consistent delivery. Hosting ensures that the application remains available, performant, and capable of scaling to meet user demand, all while securing data and maintaining system integrity
+Ensuring fast, error-free, and consistent delivery. Vercel Hosting ensures that the application remains available, performant, and capable of scaling to meet user demand, all while securing data and maintaining system integrity
 
 ## Objective 3 : Enhance UI/ UX 
 
