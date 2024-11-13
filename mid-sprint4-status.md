@@ -12,6 +12,7 @@
 | Hotel Booking Integration |  🔴  | 25% |
 | Itinerary Export | 🟡  | 50% |
 | Functional Testing | 🔴  | 25% |
+|create a feature to export itinerary | 🔴 20% |
 
 
 ## Current Project Status: Yellow 
