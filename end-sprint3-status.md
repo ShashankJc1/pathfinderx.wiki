@@ -16,9 +16,9 @@
 
 
 
-## Current Project Status: 
+## Current Project Status: AMBER
 
-The project is assessed as Green, as all core objectives for Sprint 3 have been completed successfully. 
+The project is assessed as AMBER, as all core objectives for Sprint 3 have been completed successfully. 
 
 
 ## Team Goals for the upcoming week: 
