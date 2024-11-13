@@ -11,3 +11,7 @@ Goal:
 The goal of deployment and hosting is to deliver a secure, scalable, and reliable application experience to users. 
 Ensuring fast, error-free, and consistent delivery. Hosting ensures that the application remains available, performant, and capable of scaling to meet user demand, all while securing data and maintaining system integrity
 
+Objective 3 : Enhance UI/ UX 
+
+Goal:
+The goal of enhancing UI/UX is to create an intuitive, visually appealing interface that makes navigation simple and engaging for users. By aligning design with user needs and reducing friction, enhanced UI/UX fosters satisfaction, encourages return visits, and builds brand loyalty.
