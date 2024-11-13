@@ -1,6 +1,6 @@
-Sprint 4 Plan - Objectives
+## Sprint 4 Plan - Objectives
 
-Objective 1: CI/CD Implementation
+## Objective 1: CI/CD Implementation
 
 Goal: 
 The goal of CI/CD implementation is to automate and streamline the software development process, allowing teams to integrate, test, and deploy code more frequently, quickly, and reliably for Better End-User Experience.
