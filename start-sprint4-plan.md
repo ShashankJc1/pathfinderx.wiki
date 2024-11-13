@@ -1,9 +1,11 @@
 Sprint 4 Plan - Objectives
-Objective 1: 
-Goal: Implement a robust, secure payment process to enhance user confidence and safety in transactions.
-Tasks:
 
-Objective 2: 
+Objective 1: CI/CD Implementation
+
 Goal: 
-Tasks:
+The goal of CI/CD implementation is to automate and streamline the software development process, allowing teams to integrate, test, and deploy code more frequently, quickly, and reliably for Better End-User Experience.
+
+Objective 2: Deployment and hosting
+Goal: The goal of deployment and hosting is to deliver a secure, scalable, and reliable application experience to users. 
+Ensuring fast, error-free, and consistent delivery. Hosting ensures that the application remains available, performant, and capable of scaling to meet user demand, all while securing data and maintaining system integrity
 
