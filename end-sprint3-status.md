@@ -13,16 +13,15 @@
 | Setting up the login page|  :green_circle: | 100% |
 | Designing the dashboard | :green_circle: | 100% |
 | Database setup for contact and signup pages | :green_circle: | 100% |
-| Upgraded website structure with UI/UX| :red_circle: | 0% |
-|  logout Feature | :red_circle: | 0% |
-| edit profile UI | :red_circle: | 0% |
-| Location Functionality | :red_circle:| 0% |
-| Implementing AI trip creation functionality | :red_circle: | 0% |
-| Creating API for flight Booking | :red_circle: | 0% |
-| Implementing Google geolocation api | :red_circle: | 0% |
-| Payment Gateway Integration | :red_circle: | 0% |
-| Hotel Booking Integration|  :red_circle: | 0% |
-| Itinerary Export | :red_circle: | 0% |
+| Upgraded website structure with UI/UX| :green_circle: | 0% |
+|  logout Feature | :green_circle: | 0% |
+| edit profile UI | :green_circle: | 0% |
+| Implementing AI trip creation functionality | :green_circle: | 0% |
+| Creating API for flight Booking | :green_circle: | 0% |
+| Implementing Google geolocation api | :green_circle: | 0% |
+| Payment Gateway Integration | :green_circle: | 0% |
+| Hotel Booking Integration|  :green_circle: | 0% |
+| Itinerary Export | :yellow_circle: | 50% |
 | Performance Testing | :red_circle: | 0% |
 | Unittesting Testing | :red_circle: | 0% |
 | API endpoint Testing | :red_circle: | 0% |
