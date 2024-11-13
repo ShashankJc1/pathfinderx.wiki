@@ -22,7 +22,11 @@
 | Payment Gateway Integration | :red_circle: | 0% |
 | Hotel Booking Integration|  :red_circle: | 0% |
 | Itinerary Export | :red_circle: | 0% |
-| Functional Testing | :red_circle: | 0% |
+| Performance Testing | :red_circle: | 0% |
+| Unittesting Testing | :red_circle: | 0% |
+| API endpoint Testing | :red_circle: | 0% |
+| Implementing CI/CD using Github actions | :red_circle: | 0% |
+| Deployment and hosting | :red_circle: | 0% |
 
 
 ## Current Project Status: GREEN
