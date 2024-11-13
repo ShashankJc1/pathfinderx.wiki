@@ -20,3 +20,8 @@ Objective 4: Unit Testing
 
 Goal:
 The goal of unit testing is to ensure that individual components of code function correctly in isolation, helping to catch errors early in development. By validating each unit, developers can build a more reliable and maintainable application, reducing the risk of errors in later stages.
+
+Objective 5: Performance Testing
+
+Goal:
+The goal of performance testing is to evaluate how an application performs under various conditions like data volume and ensure the system can handle expected traffic, and optimize resource usage to maintain smooth, responsive user experiences.
