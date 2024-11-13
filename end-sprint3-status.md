@@ -41,6 +41,7 @@ The project is assessed as AMBER,
 * Perform System Testing
 * System Deployment
 * Preparing for the final presentation
+* Completing the backlog task 
 
 ## Individual Team Member Status:
 
