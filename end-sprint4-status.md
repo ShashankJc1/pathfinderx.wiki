@@ -44,12 +44,12 @@
 
 ## Individual Team Member Status:
 
-* **Shashank**: successfully integrated the Booking.com API via RapidAPI for hotel booking functionality. Set up endpoints to allow users to search for hotels based on location, check-in/out dates, and preferences, retrieving real-time availability and pricing data. 
+* **Shashank**: 
 
-* **Jinal**: working on the feature of exporting the travel itinerary in a PDF format
-* **Chaitanya**: Focused on the payment integration, working with the Payment API to establish secure transaction flows. However, I encountered several issues, such as compatibility challenges with the API and unexpected behavior in handling payment data. These technical obstacles have delayed full implementation, and now currently troubleshooting and working closely with the team to resolve this issue. 
-* **Hemanth**: Working on testing the backend functionalities and API endpoints. However, couldn't complete the testing as expected due to several issues, including limited testing resources and unexpected complexities in setting up the automation framework. These challenges impacted the overall test coverage and delayed progress
-* **Raghavi**: As the project manager, focused on organizing the project board and maintaining the GitHub wiki. Involved in tracking task progress, updating project documentation
+* **Jinal**: 
+* **Chaitanya**: 
+* **Hemanth**: 
+* **Raghavi**:
 
 ## Team activities:
 
