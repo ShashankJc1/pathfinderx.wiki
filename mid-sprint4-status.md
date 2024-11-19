@@ -1,7 +1,7 @@
 # Project Status Update
 
 ###  Mid of Sprint 4
-### Date:  11/12/2024
+### Date:  11/19/2024
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
@@ -53,7 +53,7 @@ In the next week, we aim to:
 
 ## Team activities:
 
-*  10/30/2024 - weekly discussion on tasks for the current sprint and suggestions.
+*  11/14/2024 - weekly discussion on tasks for the current sprint and suggestions.
 
 
 ## Team Project Decisions:
