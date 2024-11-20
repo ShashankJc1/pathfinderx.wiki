@@ -44,7 +44,7 @@ In the next week, we aim to:
 
 * Katreddy Siva Hemanth Reddy - working on the testing plan 
 
-* Sai Chaitanya Musunuru - working on the hotel booking api 
+* Sai Chaitanya Musunuru - working on the hotel booking api encountered several challenges, including API compatibility issues and unexpected behavior in handling payment data. These technical obstacles have delayed full implementation, actively troubleshooting and collaborating closely with my team to resolve them.
 
 * Raghavi Suresh - worked on the modification of Itinerary feature 
 
