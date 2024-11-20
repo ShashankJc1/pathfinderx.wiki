@@ -9,10 +9,10 @@
     * Ensure individual components are working as expected.
 
 
-* Automated End-to-End Testing:
+  * Automated End-to-End Testing:
 
-  * Simulate user workflows, such as logging in, searching for flights, and using AI-powered trip recommendations.
-  * Test the full user experience, including sidebar navigation, filters, and infinite scroll functionality.
+    * Simulate user workflows, such as logging in, searching for flights, and using AI-powered trip recommendations.
+    * Test the full user experience, including sidebar navigation, filters, and infinite scroll functionality.
 
 * Goals:
 
