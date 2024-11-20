@@ -8,13 +8,11 @@
     * Test core functions like user login, signup, and data validation.
     * Ensure individual components are working as expected.
 
-* Automated Integration Testing:
-
-  * Verify that API routes (e.g., signup, login, profile update) work together with the frontend and database.
 
 * Automated End-to-End Testing:
 
-  * Simulate user interactions (login, signup, dashboard navigation) to ensure the full user experience works as intended.
+  * Simulate user workflows, such as logging in, searching for flights, and using AI-powered trip recommendations.
+  * Test the full user experience, including sidebar navigation, filters, and infinite scroll functionality.
 
 * Goals:
 
