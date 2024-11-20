@@ -46,7 +46,7 @@ In the next week, we aim to:
 
 * Sai Chaitanya Musunuru - working on the hotel booking api encountered several challenges, including API compatibility issues and unexpected behavior in handling payment data. These technical obstacles have delayed full implementation, actively troubleshooting and collaborating closely with my team to resolve them.
 
-* Raghavi Suresh - worked on the modification of Itinerary feature 
+* Raghavi Suresh - working on hosting the app.  Focused on backend testing by implementing unit tests along with hemanth . Addressed some performance issues related to the API response time 
 
 * Jinal Shah - Working on exporting the travel itinerary in a portable format
 
