@@ -25,8 +25,8 @@
 | API endpoint Testing | 🟢  | 100% |
 | Unittesting Testing | :red_circle: | 0% |
 | Performance Testing | :red_circle: | 0% |
-| Implementing CI/CD using Github actions | :red_circle: | 100% |
-| Deployment and hosting | :red_circle: | 100% |
+| Implementing CI/CD using Github actions | 🟢  | 100% |
+| Deployment and hosting | 🟢  | 100% |
 
 
 
