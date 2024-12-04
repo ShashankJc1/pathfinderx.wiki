@@ -36,11 +36,11 @@
 
 ## Individual Team Member Status:
 
-* **Shashank**: 
-* **Jinal**: 
-* **Chaitanya**: 
-* **Hemanth**: 
-* **Raghavi**:
+* **Shashank**: worked on deployment and E2E testing 
+* **Jinal**:  Worked on presentation for description and requirements
+* **Chaitanya**: worked on presentation
+* **Hemanth**: worked on presentation on architecture
+* **Raghavi**: worked on unit testing 
 
 ## Team activities:
 
