@@ -23,7 +23,7 @@
 | Hotel Booking Integration|  :green_circle: | 100% |
 | Itinerary Export | 🟢  | 50% |
 | API endpoint Testing | 🟢  | 100% |
-| Unittesting Testing | :red_circle: | 0% |
+| Unittesting Testing | 🟢  | 100% |
 | Implementing CI/CD using Github actions | 🟢  | 100% |
 | Deployment and hosting | 🟢  | 100% |
 
