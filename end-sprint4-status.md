@@ -19,7 +19,6 @@
 | Implementing AI trip creation functionality | :green_circle: | 100% |
 | Creating API for flight Booking | :green_circle: | 100% |
 | Implementing Google geolocation api | :green_circle: | 100% |
-| Payment Gateway Integration | :yellow_circle: | 80% |
 | Hotel Booking Integration|  :green_circle: | 100% |
 | Itinerary Export | 🟢  | 50% |
 | API endpoint Testing | 🟢  | 100% |
