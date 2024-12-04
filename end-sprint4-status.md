@@ -30,7 +30,7 @@
 
 
 
-## Current Project Status: AMBER
+## Current Project Status: Green
 
 `The current project status is assessed as green, reflecting that while some progress has been made, several key objectives for Sprint 3 remain incomplete and are now in the project’s backlog. 1) Automating tests for all backend functionalities, 2) Implementing a Payment API, 3) Developing a Hotel Booking API, and 4) Creating an Itinerary export feature. Of these, only the Hotel Booking API has been successfully implemented.  the testing automation was delayed due to testing skills within the team, while the Payment API faced integration challenges due to security considerations. Additionally, the Itinerary export feature required dependencies that were not prioritized in earlier sprints. These issues have collectively contributed to the backlog.
 
