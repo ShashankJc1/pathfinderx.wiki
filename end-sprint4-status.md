@@ -44,8 +44,8 @@
 
 ## Team activities:
 
-* 11/7/2024 Team meeting to discuss the current features issues and task completion.
-* 11/11/2024 Raghavi and Jinal meetup for project sprint status and sprint 4 planning
+* 11/23/2024 Team meeting to discuss the current features issues and task completion.
+* 11/27/2024 Raghavi and Jinal meetup for project sprint status and sprint 4 planning
  
 
 ## Team Project Decisions:
