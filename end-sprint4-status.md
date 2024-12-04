@@ -24,7 +24,6 @@
 | Itinerary Export | 🟢  | 50% |
 | API endpoint Testing | 🟢  | 100% |
 | Unittesting Testing | :red_circle: | 0% |
-| Performance Testing | :red_circle: | 0% |
 | Implementing CI/CD using Github actions | 🟢  | 100% |
 | Deployment and hosting | 🟢  | 100% |
 
@@ -33,19 +32,11 @@
 
 ## Current Project Status: AMBER
 
-`The current project status is assessed as green, reflecting that while some progress has been made, several key objectives for Sprint 3 remain incomplete and are now in the project’s backlog. 1) Automating tests for all backend functionalities, 2) Implementing a Payment API, 3) Developing a Hotel Booking API, and 4) Creating an Itinerary export feature. Of these, only the Hotel Booking API has been successfully implemented.  the testing automation was delayed due to testing skills within the team, while the Payment API faced integration challenges due to security considerations. Additionally, the Itinerary export feature required dependencies that were not prioritized in earlier sprints. These issues have collectively contributed to the backlog.`
-
-## Team Goals for the upcoming week: 
-
-* Performance, unit and API endpoints Testing
-* Implementing CI/CD using GitHub actions
-* Deployment and hosting
-* Completing the backlog task 
+`The current project status is assessed as green, reflecting that while some progress has been made, several key objectives for Sprint 3 remain incomplete and are now in the project’s backlog. 1) Automating tests for all backend functionalities, 2) Implementing a Payment API, 3) Developing a Hotel Booking API, and 4) Creating an Itinerary export feature. Of these, only the Hotel Booking API has been successfully implemented.  the testing automation was delayed due to testing skills within the team, while the Payment API faced integration challenges due to security considerations. Additionally, the Itinerary export feature required dependencies that were not prioritized in earlier sprints. These issues have collectively contributed to the backlog.
 
 ## Individual Team Member Status:
 
 * **Shashank**: 
-
 * **Jinal**: 
 * **Chaitanya**: 
 * **Hemanth**: 
@@ -53,7 +44,7 @@
 
 ## Team activities:
 
-*  11/7/2024 Team meeting to discuss the current features issues and task completion.
+* 11/7/2024 Team meeting to discuss the current features issues and task completion.
 * 11/11/2024 Raghavi and Jinal meetup for project sprint status and sprint 4 planning
  
 
